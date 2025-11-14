@@ -1,0 +1,118 @@
+RENAN FARIAS
+Analista de Suporte Técnico
+
+INFORMAÇÕES DE CONTATO
+Email: renan.farias@email.com
+Telefone: (11) 98765-4321
+LinkedIn: linkedin.com/in/renanfarias
+Localização: São Paulo, SP
+
+================================================================================
+
+RESUMO PROFISSIONAL
+
+Analista de Suporte Técnico com sólida experiência em atendimento ao cliente, resolução de problemas técnicos e suporte a sistemas. Especializado em diagnóstico e solução de incidentes de TI, com foco em excelência no atendimento e satisfação do usuário. Experiência em ambientes Windows e Linux, gerenciamento de redes, hardware e software corporativo. Comprometido com a melhoria contínua de processos e redução de tempo de resolução de chamados.
+
+================================================================================
+
+EXPERIÊNCIA PROFISSIONAL
+
+Analista de Suporte Técnico | Empresa XYZ Tecnologia
+Janeiro 2023 - Presente
+
+- Prestação de suporte técnico N1 e N2 para mais de 500 usuários corporativos
+- Resolução de incidentes relacionados a hardware, software, redes e sistemas operacionais
+- Atendimento via telefone, email e sistema de tickets com SLA de 95% de cumprimento
+- Instalação, configuração e manutenção de estações de trabalho Windows 10/11
+- Suporte a aplicações corporativas incluindo Microsoft Office 365, Teams e SharePoint
+- Documentação de procedimentos técnicos e criação de base de conhecimento
+- Treinamento de novos usuários em ferramentas e sistemas corporativos
+
+Técnico de Suporte | ABC Soluções em TI
+Março 2021 - Dezembro 2022
+
+- Atendimento de chamados técnicos via help desk e suporte remoto
+- Diagnóstico e resolução de problemas em hardware e software
+- Configuração de impressoras, scanners e periféricos de rede
+- Suporte a conectividade de rede e VPN para usuários remotos
+- Manutenção preventiva e corretiva de equipamentos de informática
+- Gerenciamento de inventário de ativos de TI
+
+Assistente de Suporte Técnico | Tech Solutions Ltda
+Janeiro 2020 - Fevereiro 2021
+
+- Suporte técnico de primeiro nível para usuários internos
+- Abertura e acompanhamento de chamados no sistema de tickets
+- Instalação e configuração de softwares corporativos
+- Auxílio na configuração de contas de email e acesso a sistemas
+- Suporte básico em redes e conectividade
+
+================================================================================
+
+FORMAÇÃO ACADÊMICA
+
+Tecnólogo em Redes de Computadores
+Universidade Tecnológica Federal
+Conclusão: 2022
+
+Técnico em Informática
+ETEC - Escola Técnica Estadual
+Conclusão: 2019
+
+================================================================================
+
+CERTIFICAÇÕES
+
+- ITIL Foundation v4 - Gerenciamento de Serviços de TI
+- CompTIA A+ - Suporte Técnico e Hardware
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+- HDI Support Center Analyst
+
+================================================================================
+
+COMPETÊNCIAS TÉCNICAS
+
+Sistemas Operacionais:
+- Windows 10/11
+- Windows Server 2016/2019
+- Linux (Ubuntu, CentOS)
+- macOS
+
+Ferramentas e Aplicações:
+- Microsoft Office 365
+- Active Directory
+- ServiceNow / GLPI
+- TeamViewer / AnyDesk
+
+Redes e Infraestrutura:
+- TCP/IP, DNS, DHCP
+- VPN e acesso remoto
+- Configuração de roteadores
+- Troubleshooting de rede
+
+Hardware e Manutenção:
+- Montagem e manutenção de PCs
+- Diagnóstico de hardware
+- Impressoras e periféricos
+- Backup e recuperação
+
+================================================================================
+
+HABILIDADES COMPLEMENTARES
+
+- Excelente comunicação verbal e escrita
+- Capacidade de trabalhar sob pressão e cumprir prazos
+- Foco em atendimento ao cliente e satisfação do usuário
+- Habilidade para trabalhar em equipe e de forma independente
+- Proatividade na identificação e resolução de problemas
+- Organização e gestão de múltiplas tarefas simultâneas
+- Aprendizado rápido de novas tecnologias
+
+================================================================================
+
+IDIOMAS
+
+- Português - Nativo
+- Inglês - Intermediário (leitura técnica)
+
+================================================================================
