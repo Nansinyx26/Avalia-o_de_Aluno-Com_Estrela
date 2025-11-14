@@ -1,0 +1,87 @@
+RENAN FARIAS
+Analista de Suporte Técnico | Especialista em TI
+
+INFORMAÇÕES DE CONTATO
+Email: renanfarias@email.com
+Telefone: (XX) XXXXX-XXXX
+LinkedIn: linkedin.com/in/renanfarias
+Localização: [Cidade, Estado]
+
+RESUMO PROFISSIONAL
+Profissional de TI com experiência sólida em suporte técnico, helpdesk, infraestrutura de TI e atendimento ao cliente. Especializado em resolução de problemas técnicos, manutenção de sistemas, configuração de hardware e software, e suporte a usuários. Conhecimento em sistemas operacionais Windows e Linux, redes, Active Directory, e ferramentas de gestão de TI. Focado em entregar soluções eficientes e melhorar a experiência do usuário.
+
+COMPETÊNCIAS TÉCNICAS
+- Suporte Técnico N1, N2 e N3
+- Helpdesk e Service Desk
+- Sistemas Operacionais: Windows (7/8/10/11), Windows Server, Linux
+- Active Directory (AD)
+- Microsoft Office 365
+- Redes de Computadores (TCP/IP, DNS, DHCP)
+- Hardware e Software
+- Troubleshooting e Diagnóstico de Problemas
+- Instalação e Configuração de Sistemas
+- Manutenção Preventiva e Corretiva
+- Gestão de Tickets (GLPI, ServiceNow, Jira)
+- Virtualização (VMware, VirtualBox)
+- Backup e Recuperação de Dados
+- Segurança da Informação
+- Atendimento ao Cliente
+- ITIL Foundation
+
+EXPERIÊNCIA PROFISSIONAL
+
+Analista de Suporte Técnico
+[Nome da Empresa] | [Período]
+- Prestação de suporte técnico N1 e N2 para usuários internos e externos
+- Resolução de incidentes e requisições através de sistema de tickets
+- Instalação, configuração e manutenção de hardware e software
+- Administração de contas no Active Directory
+- Suporte remoto e presencial a usuários
+- Configuração de estações de trabalho, impressoras e periféricos
+- Documentação de procedimentos técnicos e base de conhecimento
+- Treinamento de usuários em sistemas e ferramentas corporativas
+- Manutenção preventiva e corretiva de equipamentos
+- Gestão de inventário de ativos de TI
+
+Técnico de Suporte
+[Nome da Empresa] | [Período]
+- Atendimento de chamados via telefone, email e chat
+- Diagnóstico e resolução de problemas técnicos
+- Suporte a aplicações corporativas
+- Configuração de acesso à rede e VPN
+- Instalação de sistemas operacionais e aplicativos
+- Suporte a dispositivos móveis (smartphones e tablets)
+- Abertura e acompanhamento de chamados com fornecedores
+- Cumprimento de SLA estabelecido
+
+FORMAÇÃO ACADÊMICA
+
+Tecnólogo em Redes de Computadores
+[Nome da Instituição] | [Ano de Conclusão]
+
+Técnico em Informática
+[Nome da Instituição] | [Ano de Conclusão]
+
+CERTIFICAÇÕES
+- ITIL Foundation
+- Microsoft Certified: Azure Fundamentals
+- CompTIA A+
+- [Outras certificações relevantes]
+
+CURSOS E TREINAMENTOS
+- Suporte Técnico Avançado
+- Administração de Redes
+- Segurança da Informação
+- Gestão de Service Desk
+- Atendimento ao Cliente
+
+IDIOMAS
+- Português: Nativo
+- Inglês: Intermediário (Leitura e Escrita)
+
+INFORMAÇÕES ADICIONAIS
+- Disponibilidade para trabalho presencial, híbrido ou remoto
+- Experiência com metodologias ágeis
+- Habilidades de comunicação e trabalho em equipe
+- Proatividade e foco em resultados
+- Capacidade de trabalhar sob pressão
